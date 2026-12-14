@@ -16,7 +16,7 @@ import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertNotNull;
 import static org.junit.Assert.assertTrue;
 
-/** 设备端验证底部信息区块、动态版本号与可滚动性。 */
+/** 设备端验证底部信息区块、动态版本号与可滚动性（源码内不含作者邮箱）。 */
 @RunWith(AndroidJUnit4.class)
 public class MainFooterSmokeTest {
 
@@ -25,12 +25,13 @@ public class MainFooterSmokeTest {
         try (ActivityScenario<MainActivity> scenario = ActivityScenario.launch(MainActivity.class)) {
             scenario.onActivity(activity -> {
                 TextView version = activity.findViewById(R.id.footerVersion);
-                TextView email = activity.findViewById(R.id.footerEmail);
+                TextView contact = activity.findViewById(R.id.footerContact);
                 assertNotNull(activity.findViewById(R.id.footerCard));
                 assertEquals("版本：" + BuildConfig.VERSION_NAME
                                 + "（" + BuildConfig.VERSION_CODE + "）",
                         version.getText().toString());
-                assertEquals("邮箱：3679265780@qq.com", email.getText().toString());
+                assertEquals("项目仓库：github.com/sillycats/XhsDownloader",
+                        contact.getText().toString());
                 assertEquals(View.VISIBLE, activity.findViewById(R.id.btnParse).getVisibility());
                 ScrollView scroll = activity.findViewById(R.id.mainScroll);
                 scroll.fullScroll(View.FOCUS_DOWN);

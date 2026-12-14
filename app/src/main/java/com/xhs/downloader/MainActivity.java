@@ -1,12 +1,10 @@
 package com.xhs.downloader;
 
 import android.app.Dialog;
-import android.content.ActivityNotFoundException;
 import android.content.ClipData;
 import android.content.ClipboardManager;
 import android.content.Intent;
 import android.graphics.Color;
-import android.net.Uri;
 import android.graphics.drawable.ColorDrawable;
 import android.os.Bundle;
 import android.os.Handler;
@@ -88,7 +86,6 @@ public class MainActivity extends AppCompatActivity {
         TextView footerVersion = findViewById(R.id.footerVersion);
         footerVersion.setText("版本：" + BuildConfig.VERSION_NAME
                 + "（" + BuildConfig.VERSION_CODE + "）");
-        findViewById(R.id.footerEmail).setOnClickListener(v -> sendEmail());
 
         loginLauncher = registerForActivityResult(
                 new ActivityResultContracts.StartActivityForResult(),
@@ -249,16 +246,6 @@ public class MainActivity extends AppCompatActivity {
     private void clearInput() {
         input.setText("");
         input.requestFocus();
-    }
-
-    private void sendEmail() {
-        Intent intent = new Intent(Intent.ACTION_SENDTO,
-                Uri.parse("mailto:3679265780@qq.com"));
-        try {
-            startActivity(intent);
-        } catch (ActivityNotFoundException e) {
-            toast("未找到可发送邮件的应用");
-        }
     }
 
     private void setBusy(boolean value) {

@@ -311,7 +311,7 @@
                             android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:lineSpacingExtra="3dp"
-                            android:text="侵权处理：如权利人认为本应用的使用侵犯了您的合法权益，请发送邮件至 xxxxxxxxxx@mail.com，说明具体情况并附版权证明文件，核实后我会积极配合下架、删除相关内容。"
+                            android:text="侵权处理：如权利人认为本应用的使用侵犯了您的合法权益，请通过项目仓库的 Issue（标题注明“侵权投诉”）提交具体情况与权属证明文件，核实后我会立即配合下架、删除相关内容。完整的投诉流程见仓库 docs/COPYRIGHT.md。"
                             android:textColor="@color/text_sub"
                             android:textSize="12sp" />
 
@@ -325,24 +325,18 @@
                         <TextView
                             android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:text="作者：豆包AI"
+                            android:text="作者：sillycats"
                             android:textColor="@color/text_sub"
                             android:textSize="12sp" />
 
                         <TextView
-                            android:id="@+id/footerEmail"
-                            android:layout_width="wrap_content"
+                            android:id="@+id/footerContact"
+                            android:layout_width="match_parent"
                             android:layout_height="wrap_content"
                             android:layout_marginTop="6dp"
-                            android:background="?attr/selectableItemBackground"
-                            android:clickable="true"
-                            android:focusable="true"
-                            android:paddingTop="2dp"
-                            android:paddingBottom="2dp"
-                            android:text="邮箱：xxxxxxxxxx@mail.com"
-                            android:textColor="@color/xhs_red"
-                            android:textSize="12sp"
-                            android:textStyle="bold" />
+                            android:text="项目仓库：github.com/sillycats/XhsDownloader"
+                            android:textColor="@color/text_sub"
+                            android:textSize="12sp" />
 
                         <TextView
                             android:id="@+id/footerVersion"

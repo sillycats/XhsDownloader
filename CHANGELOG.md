@@ -2,6 +2,16 @@
 
 版本号与 `app/build.gradle` 中的 `versionName` / `versionCode` 对应。日期未标注的条目为历史版本按功能迭代整理。
 
+## 未发布（main 分支）
+
+**隐私调整：移除源码内的作者邮箱**
+
+- 删除 `MainActivity.sendEmail()` 与 `mailto:` 跳转逻辑，源码、布局、字符串资源中不再出现任何邮箱地址。
+- 主界面底部信息卡片：移除可点击的“邮箱”条目，改为展示项目仓库地址；作者署名统一为 `sillycats`。
+- “侵权处理”文案改为引导至项目仓库 Issue，与文档保持一致。
+- `MainFooterSmokeTest` 同步改为校验项目仓库地址，不再断言邮箱。
+- 权利投诉专用邮箱**仅保留**在 [docs/COPYRIGHT.md 第七节](docs/COPYRIGHT.md#七侵权通知与删除)，便于权利人被发现并第一时间联系处理。
+
 ## 2.0（versionCode 11）
 
 **新增：媒体链接复制**

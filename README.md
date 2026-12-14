@@ -256,7 +256,9 @@ XhsDownloader/
 | [LICENSE](LICENSE) | PolyForm Noncommercial License 1.0.0（源码公开、仅限非商业使用） |
 | [docs/DISCLAIMER.md](docs/DISCLAIMER.md) | 免责声明：非官方、用途限制、禁止行为、无担保、责任限制、赔偿、投诉与下架流程 |
 | [docs/PRIVACY.md](docs/PRIVACY.md) | 隐私声明：零收集、数据清单、权限说明、第三方数据流向、删除方式 |
-| [docs/COPYRIGHT.md](docs/COPYRIGHT.md) | 版权与知识产权声明：代码权利归属、内容权利归属、商标声明、第三方组件许可 |
+| [docs/COPYRIGHT.md](docs/COPYRIGHT.md) | 版权与知识产权声明：代码权利归属、内容权利归属、商标声明、第三方组件许可、**权利投诉专用邮箱** |
+
+> **权利人投诉**：请使用 [版权声明第七节](docs/COPYRIGHT.md#七侵权通知与删除) 公布的专用邮箱（邮件标题注明“侵权投诉”）。为保证作者个人隐私，该邮箱**只在版权声明中公布**，源码与安装包中不含任何邮箱地址；核实后 7 个工作日内删除或下架相关内容。
 
 摘要（不构成对上述文本的替代）：
 
