@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="xhs_red">#FF2442</color>
+    <color name="xhs_red_dark">#D81B38</color>
+    <color name="page_bg">#FFF8F8</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_main">#1F1F1F</color>
+    <color name="text_sub">#7A7A7A</color>
+    <color name="divider">#F0E4E4</color>
+    <color name="success">#15803D</color>
+    <color name="error">#B91C1C</color>
+    <color name="ic_launcher_bg">#FF2442</color>
+    <color name="thumb_bg">#F2E7E7</color>
+    <color name="input_bg">#FAFAFA</color>
+    <color name="overlay_dark">#66000000</color>
+    <color name="badge_bg">#8A000000</color>
+    <color name="viewer_bg">#000000</color>
+</resources>

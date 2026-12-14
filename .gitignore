@@ -1,0 +1,44 @@
+# Gradle
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar
+local.properties
+gradle-app.setting
+.gradletasknamecache
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+captures/
+.externalNativeBuild/
+.cxx/
+release/
+
+# 构建产物与签名材料（严禁提交）
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.jks
+*.keystore
+*.p12
+*.pepk
+keystore.properties
+signing.properties
+apk-sha256.txt
+
+# 本地笔记与测试产物
+*.log
+*.hprof
+crash-*.txt
+/tmp/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini

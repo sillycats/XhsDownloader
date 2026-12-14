@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">小红书解析下载</string>
+    <string name="login_title">小红书登录</string>
+    <string name="preview_title">解析结果</string>
+    <string name="profile_title">用户笔记</string>
+    <string name="viewer_title">查看媒体</string>
+</resources>

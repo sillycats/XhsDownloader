@@ -1,0 +1,15 @@
+* text=auto eol=lf
+*.java text eol=lf
+*.xml text eol=lf
+*.gradle text eol=lf
+*.md text eol=lf
+*.bat text eol=crlf
+gradlew text eol=lf
+gradle/wrapper/gradle-wrapper.jar binary
+*.jar binary
+*.png binary
+*.apk binary
+
+# 语言统计：把文档与测试资源排除在外
+docs/** linguist-documentation
+*.md linguist-documentation

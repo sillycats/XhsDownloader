@@ -1,0 +1,97 @@
+{
+  "atUserList": [],
+  "time": 1796292918000,
+  "type": "normal",
+  "tagList": [],
+  "lastUpdateTime": 1796292919000,
+  "ipLocation": "广东",
+  "shareInfo": {
+    "unShare": false
+  },
+  "noteId": "6b11413600000000090159e8",
+  "title": "用 Claude Fable 做了个浏览器射击训练场",
+  "desc": "做了个网页版「实弹靶场训练器」Live-Fire Range Trainer  不用下载，打开链接就能玩\n亮点：\n第一人称瞄准 / 射击训练\n多把枪械，真实口径与参数\nG1 阻力弹道，能看到弹道轨迹\n固定靶 / 移动靶，距离 10m–800m\n白天 / 黄昏 / 夜晚 / 室内 / 沙漠场景\n中英双语\n玩法：选枪 → 调距离和场景 → Start training  左键开火，右键开镜，R 换弹\n在线试玩： https://crisp-vigil-aj5x.here.now/\n用 Claude Fable 5.2 做的网页游戏\n#网页游戏 #射击游戏 #AI做游戏 #Claude #Fable #ThreeJS #靶场训练",
+  "user": {
+    "userId": "5e2edb450000000001006a2e",
+    "nickname": "加加",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo3109osrnq6i605nherd2g8qhemso896o",
+    "xsecToken": "ABgVAeb52cdbC5Ka_wrIME9WcnQZEMTMSPoNf_m9FbF5I="
+  },
+  "interactInfo": {
+    "relation": "none",
+    "niceCount": "",
+    "collected": false,
+    "collectedCount": "93",
+    "followed": false,
+    "liked": false,
+    "likedCount": "109",
+    "commentCount": "19",
+    "shareCount": "3"
+  },
+  "imageList": [
+    {
+      "fileId": "spectrum/1040g0k0328ahdnma6a005nherd2g8qhentejv4g",
+      "width": 864,
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202612071945/ac35d326c782232dab75ffe67596b4e2/spectrum/1040g0k0328ahdnma6a005nherd2g8qhentejv4g!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202612071945/0088723a2072b9ac1a364faa9daa2d7a/spectrum/1040g0k0328ahdnma6a005nherd2g8qhentejv4g!nd_dft_wlteh_webp_3",
+      "livePhoto": false,
+      "height": 1152,
+      "url": "",
+      "traceId": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202612071945/ac35d326c782232dab75ffe67596b4e2/spectrum/1040g0k0328ahdnma6a005nherd2g8qhentejv4g!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202612071945/0088723a2072b9ac1a364faa9daa2d7a/spectrum/1040g0k0328ahdnma6a005nherd2g8qhentejv4g!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "stream": {}
+    },
+    {
+      "fileId": "spectrum/1040g0k0328ahdnma6a0g5nherd2g8qheui2mg9o",
+      "traceId": "",
+      "stream": {},
+      "livePhoto": false,
+      "height": 1152,
+      "width": 864,
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202612071945/159d51e8cb45d8649a7f0c93ea2d2630/spectrum/1040g0k0328ahdnma6a0g5nherd2g8qheui2mg9o!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202612071945/d6eded1ae94594350901e511e739e629/spectrum/1040g0k0328ahdnma6a0g5nherd2g8qheui2mg9o!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202612071945/159d51e8cb45d8649a7f0c93ea2d2630/spectrum/1040g0k0328ahdnma6a0g5nherd2g8qheui2mg9o!nd_prv_wlteh_webp_3",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202612071945/d6eded1ae94594350901e511e739e629/spectrum/1040g0k0328ahdnma6a0g5nherd2g8qheui2mg9o!nd_dft_wlteh_webp_3"
+    },
+    {
+      "width": 864,
+      "url": "",
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202612071945/9d89e0458ddf6094a5576b83ab029627/spectrum/1040g0k0328ahdnma6a105nherd2g8qhe6r5hoho!nd_prv_wlteh_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202612071945/fa9524a49437b6bfd83fbe5105f471f6/spectrum/1040g0k0328ahdnma6a105nherd2g8qhe6r5hoho!nd_dft_wlteh_webp_3"
+        }
+      ],
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202612071945/fa9524a49437b6bfd83fbe5105f471f6/spectrum/1040g0k0328ahdnma6a105nherd2g8qhe6r5hoho!nd_dft_wlteh_webp_3",
+      "stream": {},
+      "fileId": "spectrum/1040g0k0328ahdnma6a105nherd2g8qhe6r5hoho",
+      "height": 1152,
+      "traceId": "",
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202612071945/9d89e0458ddf6094a5576b83ab029627/spectrum/1040g0k0328ahdnma6a105nherd2g8qhe6r5hoho!nd_prv_wlteh_webp_3",
+      "livePhoto": false
+    }
+  ],
+  "xsecToken": "AB5O4iL12o6gs-OeKZdayUNdVzaWHXjIueUb-pSBkeutg="
+}

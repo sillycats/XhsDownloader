@@ -1,0 +1,116 @@
+{
+  "video": {
+    "media": {
+      "videoId": 138227632754094380,
+      "video": {
+        "duration": 40,
+        "md5": "10a15389ece5860382c0e7c2b668a989",
+        "hdrType": 0,
+        "drmType": 0,
+        "streamTypes": [
+          258
+        ],
+        "bizName": 110,
+        "bizId": "282342821319746400"
+      },
+      "stream": {
+        "h264": [
+          {
+            "qualityType": "HD",
+            "streamDesc": "X264_MP4",
+            "defaultStream": 0,
+            "duration": 40000,
+            "size": 2013755,
+            "backupUrls": [
+              "http://sns-bak-v1.xhscdn.com/stream/1/110/258/01eb154cb473713201037001a24b342f51_258.mp4"
+            ],
+            "weight": 59,
+            "width": 1280,
+            "volume": 0,
+            "avgBitrate": 402751,
+            "fps": 30,
+            "videoCodec": "h264",
+            "videoDuration": 40000,
+            "rotate": 0,
+            "masterUrl": "http://sns-video-v6.xhscdn.com/stream/1/110/258/01eb154cb473713201037001a24b342f51_258.mp4?sign=010412b2ecc84fa0b3b6bc0e52c6b03f&t=6b1b39b0",
+            "streamType": 258,
+            "height": 720,
+            "audioCodec": "aac",
+            "audioBitrate": 56040,
+            "hdrType": 0,
+            "vmaf": -1,
+            "format": "mp4",
+            "videoBitrate": 339965,
+            "audioDuration": 40000,
+            "audioChannels": 2,
+            "psnr": 0,
+            "ssim": 0
+          }
+        ],
+        "h265": [],
+        "h266": [],
+        "av1": []
+      }
+    },
+    "image": {
+      "thumbnailFileid": "frame/51/110/0/01eb154cb4737132001000000001a24b343558_0.webp"
+    },
+    "capa": {
+      "duration": 40
+    },
+    "mediaV2": "{\"video_id\":\"138227632754094386\",\"video\":{\"biz_name\":110,\"biz_id\":\"282342821319746400\",\"duration\":40,\"md5\":\"10a15389ece5860382c0e7c2b668a989\",\"hdr_type\":0,\"drm_type\":0,\"stream_types\":[258],\"width\":1920,\"height\":1080,\"bound\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}],\"bbox\":{\"ocr_v5\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}],\"ocr_v3\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}],\"ocr_v4\":[{\"x\":0,\"y\":0,\"w\":0,\"h\":0}],\"ocr_v2\":[{\"x\":82,\"y\":143,\"w\":1451,\"h\":436}]},\"opaque1\":{\"bottomAvgLuma\":\"34\",\"loudnorm\":\"{\\\"lpf\\\":11000.0,\\\"thrs\\\":-37.56,\\\"htp\\\":-6.22,\\\"hldns\\\":-27.65,\\\"lras\\\":4.5,\\\"version\\\":1.0,\\\"ldns\\\":-27.51,\\\"tps\\\":-7.48,\\\"ldn\\\":-21.11,\\\"lra\\\":2.8,\\\"tp\\\":-2.87,\\\"hldn\\\":-21.18,\\\"htps\\\":-9.95,\\\"hpf\\\":500.0,\\\"thr\\\":-31.19}\",\"default_screencast_stream\":\"http://sns-video-v6.xhscdn.com/stream/1/110/258/01eb154cb473713201037001a24b342f51_258.mp4?sign=010412b2ecc84fa0b3b6bc0e52c6b03f&t=6b1b39b0\",\"publish_over_threshold\":\"1\",\"raw_size_byte\":\"8282947\",\"hasHumanVoice\":\"false\",\"taxonomy_level3\":\"c00000000000000000000284\",\"taxonomy_level2\":\"c00000000000000000000811\",\"taxonomy_level1\":\"5ab094be481d26b8ef904606\",\"topAvgLuma\":\"38\",\"domestic\":\"1\",\"isSupportSubtitle\":\"false\",\"rightAvgLuma\":\"32\",\"audioLevInfo\":\"{\\\"audio_quality_level\\\":\\\"G\\\",\\\"mos_overall\\\":2.9961,\\\"version\\\":\\\"3.0\\\"}\",\"audioClsInfo\":\"{\\\"music_ratio\\\":0.9999999750000006,\\\"freesound_ratio\\\":0.0,\\\"speech_ratio\\\":0.0}\"}},\"stream\":{\"h264\":[{\"stream_type\":258,\"stream_desc\":\"X264_MP4\",\"default_stream\":0,\"format\":\"mp4\",\"width\":1280,\"height\":720,\"duration\":40000,\"size\":2013755,\"volume\":0.0,\"avg_bitrate\":402751,\"fps\":30,\"video_codec\":\"h264\",\"video_bitrate\":339965,\"video_duration\":40000,\"audio_codec\":\"aac\",\"audio_bitrate\":56040,\"audio_duration\":40000,\"audio_channels\":2,\"rotate\":0,\"master_url\":\"http://sns-video-v6.xhscdn.com/stream/1/110/258/01eb154cb473713201037001a24b342f51_258.mp4?sign=010412b2ecc84fa0b3b6bc0e52c6b03f&t=6b1b39b0\",\"backup_urls\":[\"http://sns-bak-v1.xhscdn.com/stream/1/110/258/01eb154cb473713201037001a24b342f51_258.mp4\"],\"hdr_type\":0,\"vmaf\":-1.0,\"psnr\":0.0,\"ssim\":0.0,\"weight\":59,\"quality_type\":\"HD\",\"sr\":0,\"opaque1\":{\"pcdn_302_flag\":\"false\",\"didLoudnorm\":\"false\",\"pcdn_supplier\":\"\",\"encode_stream\":\"0\"}}],\"h265\":[],\"h266\":[],\"av1\":[]},\"user_level\":0}"
+  },
+  "lastUpdateTime": 1796559119000,
+  "ipLocation": "江苏",
+  "shareInfo": {
+    "unShare": false
+  },
+  "noteId": "6b154cd10000000029012360",
+  "title": "用开源 Skill 做产品宣传片，效果惊人",
+  "desc": "这次给刚开发的桌面端软件 TycheBot 做宣传片，试了开源项目 video-shotcraft。Codex 一次做完成片，回看居然发现好几个转场和镜头切换都挺不错诶，比我之前试过的其他开源制作 Skill 效果好多了。也不能说一次过，但视觉效果基本满足需求。单看一个画面还没什么，连起来才发现整体节奏也还可以。一键三连了。",
+  "user": {
+    "nickname": "帅锅锅盖",
+    "avatar": "https://sns-avatar-qc.xhscdn.com/avatar/1040g2jo328eg3cl178605p7a3nfgaf3u82vip28",
+    "xsecToken": "ABBerQwEmyH8sqD3o4pGsdy2s9QvRI5ivrIp_5IsyoSdA=",
+    "userId": "64ea1ddf0000000001013c7e"
+  },
+  "imageList": [
+    {
+      "width": 1920,
+      "url": "",
+      "traceId": "",
+      "urlDefault": "http://sns-webpic-qc.xhscdn.com/202612071945/3e1ac2872e054a6cdc8be327d6d81f3d/spectrum/1040g0k0328efre1jmi0g5p7a3nfgaf3ubf7s5qo!nd_dft_wgth_webp_3",
+      "stream": {},
+      "height": 1080,
+      "infoList": [
+        {
+          "imageScene": "WB_PRV",
+          "url": "http://sns-webpic-qc.xhscdn.com/202612071945/83e19c4de0cc5f8ac8380476887017e1/spectrum/1040g0k0328efre1jmi0g5p7a3nfgaf3ubf7s5qo!nd_prv_wgth_webp_3"
+        },
+        {
+          "imageScene": "WB_DFT",
+          "url": "http://sns-webpic-qc.xhscdn.com/202612071945/3e1ac2872e054a6cdc8be327d6d81f3d/spectrum/1040g0k0328efre1jmi0g5p7a3nfgaf3ubf7s5qo!nd_dft_wgth_webp_3"
+        }
+      ],
+      "urlPre": "http://sns-webpic-qc.xhscdn.com/202612071945/83e19c4de0cc5f8ac8380476887017e1/spectrum/1040g0k0328efre1jmi0g5p7a3nfgaf3ubf7s5qo!nd_prv_wgth_webp_3",
+      "livePhoto": false,
+      "fileId": "spectrum/1040g0k0328efre1jmi0g5p7a3nfgaf3ubf7s5qo"
+    }
+  ],
+  "tagList": [],
+  "atUserList": [],
+  "time": 1796558033000,
+  "type": "video",
+  "interactInfo": {
+    "collected": false,
+    "collectedCount": "1",
+    "commentCount": "1",
+    "shareCount": "",
+    "niceCount": "",
+    "liked": false,
+    "likedCount": "4",
+    "followed": false,
+    "relation": "none"
+  },
+  "xsecToken": "ABX48Cb61GjIC34JIvZdXemI0fFhmLbDV7J31Rae5IeRw="
+}
